@@ -1,35 +1,49 @@
-# Dokumentasi
-File ini dibuat untuk membantu memahami konsep database dan ORM di Node.js menggunakan Sequelize.
+# Cloud Computing Exercises — Node.js & Sequelize
+
+Kumpulan latihan Node.js untuk memahami konsep database dan ORM menggunakan Sequelize, dikerjakan untuk Praktikum Teknologi Cloud Computing.
+
+**Mahasiswa:** Muhammad Ruhul Jadid — 123230046
 
 ## Prerequisite
-1. Nodejs
-2. MySQL pake XAMPP
+
+1. Node.js
+2. MySQL (via XAMPP)
 
 ## Instalasi
-1. Setup projek node.js `npm init -y`
-2. install packagenya `npm install express mysql2 dotenv sequelize`
-3. install nodemon `npm i --save-dev nodemon`
 
-## Langkah Yang dilakukan
-1. Buat struktur foldernya dulu
+```bash
+npm init -y
+npm install express mysql2 dotenv sequelize
+npm i --save-dev nodemon
 ```
-config/ --> untuk  naruh config
-controllers/ --> untuk logika API nya
-models/ --> untuk query nya
-routes/ --> untuk route atau endopintnya
-schema/ --> untuk buat tabel database
-index.js --> untuk menjalankan server bisa juga server.js
+
+## Struktur Project
+
 ```
-1. Ubah `.env.example` menjadi `.env` dan ubah seusai database kalian
-2. Buat file config/database.js untuk konekin sequalizenya
-3. Buat file schema/User.js untuk membuat tabel nya
-4. Buat file models/userModels.js untuk querynya
-5. Buat file controllers/userController.js untuk logika API nya
-6. Buat file routes/userRoutes.js untuk route API nya
-7. Buat file index.js untuk menjalankan server
-8. Sebelum menjalankan, buat dulu databasenya kalo eror
-9. Test API pake api.rest pake extenstion REST.API
+config/        # Konfigurasi koneksi database (Sequelize)
+controllers/   # Logika API
+models/        # Query database (Sequelize models)
+routes/        # Endpoint API
+schema/        # Definisi tabel database
+index.js       # Entry point server
+```
 
+## Langkah Setup
 
-### Tambahan Diluar
-Bisa juga gak pake nodemon, tapi pake `node --watch . index.js` , nanti kalo bisa restart kalo ada perubahan ketika di save
+1. Ubah `.env.example` menjadi `.env`, sesuaikan dengan kredensial database kamu
+2. Buat `config/database.js` untuk koneksi Sequelize
+3. Buat `schema/User.js` untuk mendefinisikan tabel
+4. Buat `models/userModels.js` untuk query
+5. Buat `controllers/userController.js` untuk logika API
+6. Buat `routes/userRoutes.js` untuk endpoint API
+7. Buat `index.js` untuk menjalankan server
+8. Buat database terlebih dahulu sebelum menjalankan server
+9. Test API menggunakan `api.rest` (extension REST Client)
+
+### Catatan
+
+Bisa juga tanpa nodemon, pakai `node --watch . index.js` — server otomatis restart saat ada perubahan file.
+
+## Tech Stack
+
+Node.js · Express · Sequelize · MySQL
